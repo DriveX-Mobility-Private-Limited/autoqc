@@ -11,7 +11,7 @@ ENVIRONMENT = env("ENVIRONMENT", default="development")
 # Gemini model configuration
 AUTO_QC_GEMINI_MODEL_NAME = env(
     "AUTO_QC_GEMINI_MODEL_NAME",
-    default="gemini-2.5-flash",
+    default="gemini-3.5-flash",
 )
 GOOGLE_AGENT_PLATFORM_MODEL = env(
     "GOOGLE_AGENT_PLATFORM_MODEL",
